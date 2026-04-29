@@ -1,0 +1,15 @@
+cat > .gitignore << 'EOF'
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.db
+
+# Expo
+app/node_modules/
+app/.expo/
+app/dist/
+
+# env
+.env
+EOF
